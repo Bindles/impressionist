@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 impressionist = { git = "https://github.com/Bindles/impressionist" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
